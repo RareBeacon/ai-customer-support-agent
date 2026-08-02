@@ -1,38 +1,26 @@
-# 🎧 AI Customer Support Agent
+# Biztriach AI Business Agent v2
 
-> Handles support tickets with RAG knowledge retrieval, conversation memory, empathetic responses, and smart escalation — like a senior support rep who never sleeps.
+> One AI employee for your entire business - upgraded from AI Customer Support Agent
 
-## What It Does
-Reads incoming customer messages, retrieves relevant policy/knowledge, generates human-like responses, and escalates angry or complex cases to humans — automatically.
+## What It Does (Biztriach Platform)
 
-**Pipeline:** `Ticket In → Intent Classify → RAG Retrieval → GPT-4o Response → Escalate if needed → Log`
+This agent is now part of **Biztriach - AI Business Platform** that handles:
 
-## Real-World Impact
-- Resolves 70–80% of tickets without human intervention
-- Reduces average response time from hours to seconds
-- Remembers customer history across multiple messages
-
-## Tech Stack
-| Tool | Role |
-|------|------|
-| OpenAI GPT-4o | Response generation + intent classification |
-| RAG (keyword → Pinecone in prod) | Knowledge base retrieval |
-| In-memory session store | Conversation memory |
-| Python | Orchestration |
+- **Customer Support**: RAG + memory + escalation
+- **Business Operations via WhatsApp**: 
+  - "Sold 5 bags of rice for 85,000 each" -> Sale + Inventory -5
+  - "Bought 100 bags rice at 70k each" -> Inventory +100 + Expense
+  - "Paid rent 150,000" -> Expense tracking
+- **Inventory, Sales, Expenses, Reports**
+- **Landing Pages & Funnels + Email Campaigns**
+- **WhatsApp Cloud API Integration**
 
 ## Setup
-```bash
-pip install openai
+pip install -r requirements.txt
 export OPENAI_API_KEY=your_key
-python agent.py
-```
+python biztriach_agent.py
 
-## Key Features
-- **Intent classification** — detects refund/shipping/billing/bug/complaint
-- **Urgency scoring** — high/critical tickets get priority handling
-- **Sentiment detection** — angry customers get escalated before they churn
-- **Memory** — knows what the customer said 3 messages ago
-- **RAG** — answers from YOUR knowledge base, not hallucinations
+## Integration
+Used in Website chat widget /api/chat and WhatsApp webhook /api/whatsapp/webhook
 
----
-**Built by Philip** | AI Agents & Automation Specialist
+Built by Philip - Biztriach Founder - Lagos NG
